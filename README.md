@@ -16,7 +16,7 @@ directly: the next build replaces it.
 | File | Content |
 | --- | --- |
 | `index.jemdoc` | Biography, research interests, news and contact details |
-| `publications.jemdoc` | Publications and paper links |
+| `publications.jemdoc` | Publications and paper links generated from the CV records |
 | `talks.jemdoc` | Invited talks and conference presentations |
 | `teaching.jemdoc` | Teaching and lecture slides |
 | `service.jemdoc` | Awards and academic service |
@@ -26,6 +26,8 @@ directly: the next build replaces it.
 | `jemdoc.css` | Default jemdoc appearance, fluid page width and print styles |
 | `photos/profile.jpg` | Profile photograph |
 | `slides/` | Downloadable teaching materials |
+
+The CV repository maintains the shared publications, conference posters, and employment dates in `cv-data.json`. Run its `scripts/sync_cv.py --site /path/to/this/checkout` after updating those records. Copy the PDF from the same CV build to `cv.pdf`, then regenerate the HTML as below.
 
 News lines beginning with `#` are deliberately hidden. Remove the `#` only
 when the entry should appear again. Inline math uses `$ ... $`; display math

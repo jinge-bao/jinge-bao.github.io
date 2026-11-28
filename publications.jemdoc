@@ -1,9 +1,29 @@
 # jemdoc: menu{MENU}{publications.html}, nofooter
 = Publications
 
-- *On Estimating Quantum Divergences with $p$-Power Means * \n
+== Peer-reviewed Publications
+
+- *Learning Junta Distributions, Quantum Junta States, and $\mathsf{QAC}^0$ Circuits* \n
+  Jinge Bao, Francisco Escudero Gutiérrez \n
+  \[[https://proceedings.mlr.press/v306/bao26a.html ICML 2026, PMLR 306, 6353–6369]\] \[[https://arxiv.org/abs/2410.15822 arXiv]\] \[AQIS 2025\]
+
+- *On the Quantum Time Complexity of Divide and Conquer* \n
+  Jonathan Allcock, Jinge Bao, Aleksandrs Belovs, Troy Lee, Miklos Santha \n
+  \[[https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2025.9 ICALP 2025, LIPIcs 334, article 9, 9:1–9:20]\] \[[https://arxiv.org/abs/2311.16401 arXiv]\] \[[https://www.youtube.com/watch?v=2Vc9FzULV_E QIP 2024]\]
+
+- *Constant-depth circuits for Boolean functions and quantum memory devices using multi-qubit gates* \n
+  Jonathan Allcock, Jinge Bao, João F. Doriguello, Alessandro Luongo, Miklos Santha \n
+  \[[https://quantum-journal.org/papers/q-2024-11-20-1530/ Quantum, 8, article 1530 (2024)]\] \[[https://arxiv.org/abs/2308.08539 arXiv]\] \[QTML 2023\] \[[https://www.youtube.com/watch?v=66hoGm5TRWc TQC 2024]\]
+
+- *Quantum Algorithm for Stochastic Optimal Stopping Problems with Applications in Finance* \n
+  João F. Doriguello, Alessandro Luongo, Jinge Bao, Patrick Rebentrost, Miklos Santha \n
+  \[[https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.TQC.2022.2 TQC 2022, LIPIcs 232, article 2, 2:1–2:24]\] \[[https://arxiv.org/abs/2111.15332 arXiv]\]
+
+== Preprints
+
+- *On Estimating Quantum Divergences with $p$-Power Means* \n
   Jinge Bao, Minbo Gao, Qisheng Wang \n
-  \[[https://arxiv.org/abs/2611.01163  arXiv]\]
+  \[[https://arxiv.org/abs/2611.01163 arXiv]\]
 
 - *Optimal Diamond Distance Estimation for Unitary Channels* \n
   Jinge Bao, Qisheng Wang \n
@@ -17,50 +37,26 @@
   Jinge Bao, Minbo Gao, Penghui Yao \n
   \[[https://arxiv.org/abs/2609.37926 arXiv]\]
 
-- *Towards optimal quantum estimators for state frame potential* \n
-  Jinge Bao, Wang Fang, Yoshifumi Nakata and Qisheng Wang \n
+- *Towards Optimal Quantum Estimators for State Frame Potential* \n
+  Jinge Bao, Wang Fang, Yoshifumi Nakata, Qisheng Wang \n
   \[[https://arxiv.org/abs/2608.24711 arXiv]\]
 
-- *Forward-assisted purification: A spatiotemporal framework beyond conventional limits* \n
-  Fei Meng, Jinge Bao and Yunlong Xiao \n
-  \[[https://arxiv.org/abs/2606.02990 arXiv]\]
-  \[AQIS 2026\]
+- *Forward-Assisted Purification: A Spatiotemporal Framework Beyond Conventional Limits* \n
+  Fei Meng, Jinge Bao, Yunlong Xiao \n
+  \[[https://arxiv.org/abs/2606.02990 arXiv]\] \[AQIS 2026\]
 
-- *On estimating the quantum Tsallis relative entropy* \n
-  Jinge Bao, Minbo Gao and Qisheng Wang \n
+- *On Estimating the Quantum Tsallis Relative Entropy* \n
+  Jinge Bao, Minbo Gao, Qisheng Wang \n
   \[[https://arxiv.org/abs/2510.00752 arXiv]\]
 
 - *Language Model for Large-Text Transmission in Noisy Quantum Communications* \n
-  Yuqi Li, Zhouhang Shi, Haitao Ma, Li Shen, Jinge Bao and Yunlong Xiao \n
+  Yuqi Li, Zhouhang Shi, Haitao Ma, Li Shen, Jinge Bao, Yunlong Xiao \n
   \[[https://arxiv.org/abs/2504.20842 arXiv]\]
 
 - *Quantum algorithms and lower bounds for eccentricity, radius, and diameter in undirected graphs* \n
-  Adam Wesołowski and Jinge Bao \n
+  Adam Wesołowski, Jinge Bao \n
   \[[https://arxiv.org/abs/2502.20148 arXiv]\]
 
-- *Learning junta distributions, quantum junta states, and $\mathrm{QAC}^0$ circuits* \n
-  Jinge Bao and Francisco Escudero Gutiérrez \n
-  \[[https://arxiv.org/abs/2410.15822 arXiv]\]
-  \[AQIS 2025\]
-  \[ICML 2026\]
-
-- *On the quantum time complexity of divide and conquer* \n
-  Jonathan Allcock, Jinge Bao, Aleksandrs Belovs, Troy Lee and Miklos Santha \n
-  \[[https://arxiv.org/abs/2311.16401 arXiv]\]
-  \[[https://www.youtube.com/watch?v=2Vc9FzULV_E QIP 2024]\] \[ICALP 2025\]
-
-- *Constant-depth circuits for uniformly controlled gates and Boolean functions with application to quantum memory circuits* \n
-  Jonathan Allcock, Jinge Bao, João Doriguello, Alessandro Luongo and Miklos Santha \n
-  \[[https://arxiv.org/abs/2308.08539 arXiv]\]
-  \[[https://quantum-journal.org/papers/q-2024-11-20-1530/pdf Quantum]\]
-  \[QTML 2023\]
-  \[[https://www.youtube.com/watch?v=66hoGm5TRWc TQC 2024]\]
-
 - *Fundamental theorem for quantum asset pricing* \n
-  Jinge Bao and Patrick Rebentrost \n
+  Jinge Bao, Patrick Rebentrost \n
   \[[https://arxiv.org/abs/2212.13815 arXiv]\]
-
-- *Quantum algorithm for stochastic optimal stopping problems with applications in finance* \n
-  João Doriguello, Alessandro Luongo, Jinge Bao, Patrick Rebentrost and Miklos Santha \n
-  \[[https://arxiv.org/abs/2111.15332 arXiv]\]
-  \[[https://drops.dagstuhl.de/storage/00lipics/lipics-vol232-tqc2022/LIPIcs.TQC.2022.2/LIPIcs.TQC.2022.2.pdf TQC 2022]\]

@@ -1,6 +1,10 @@
 # jemdoc: menu{MENU}{talks.html}, nofooter
 = Talks
 
+== Quantum Testing, Learning, and Estimation
+
+- [https://kias.re.kr/kias/activities/seminars/view.do?menuNo=404003&seqno=PGN1720260901-0005 Korea Institute for Advanced Study], Seoul, Korea --- 2 September 2026.
+
 == On the Quantum Time Complexity of Divide and Conquer
 
 - SIAM Conference on Optimization, Edinburgh, UK --- June 2026.
@@ -23,3 +27,11 @@
 == Quantum Algorithm for Stochastic Optimal Stopping Problems
 
 - TQC 2022, Urbana-Champaign, Illinois, USA --- July 2022.
+
+== Conference Posters
+
+- [https://indico.nithecs.ac.za/event/12/contributions/477/ On the Quantum Advantage in Black-Box Adversarial Attacks]. Accepted poster, QTML 2026.
+- [https://tqc.iaqi.org/2026/accepted-posters/index.html On Estimating the Quantum Tsallis Relative Entropy]. Poster, TQC 2026.
+- [https://icml.cc/virtual/2026/poster/61951 Learning Junta Distributions, Quantum Junta States, and $\mathsf{QAC}^0$ Circuits]. Poster, ICML 2026 (Seoul, July 2026).
+- [https://arxiv.org/abs/2502.20148 Quantum algorithms and lower bounds for eccentricity, radius, and diameter in undirected graphs]. Poster, TQC 2025.
+- [https://arxiv.org/abs/2504.20842 Language Model for Large-Text Transmission in Noisy Quantum Communications]. Poster, QTML 2024.
